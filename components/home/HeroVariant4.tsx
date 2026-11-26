@@ -11,14 +11,14 @@ const heroReviews = [
     text: "Reema was the most professional person I have met in the industry. She was so knowledgeable about market comparisons and interest rates, and got me my dream first home!",
   },
   {
+    name: "Sowthan Ratnaganthy",
+    role: "GTA Home Seller",
+    text: "Pirasha was a fantastic partner in our home sale. From securing staging and virtual walkthroughs to working around our schedule, she sold our home with an unconditional offer!",
+  },
+  {
     name: "Phillip Henriques",
     role: "Income Property Investor",
     text: "I had an incredible experience working with Reema Shahzad. She went above and beyond to help us find the perfect income property, and her expertise was evident throughout the process.",
-  },
-  {
-    name: "Leanne Taylor",
-    role: "First-Time Buyer & Repeat Client",
-    text: "Reema was an absolute joy to work with! She helped me with my first rental and now purchasing my very first home! She walked me through every step and was so supportive.",
   }
 ];
 

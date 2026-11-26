@@ -15,9 +15,19 @@ interface Testimonial {
   text: string;
   rating: number;
   tag: string;
+  reviewUrl?: string;
 }
 
 const testimonials: Testimonial[] = [
+  {
+    name: "Geeta B. G. Rukmini Bolisetty",
+    location: "GTA, ON",
+    category: "Buyer",
+    text: "Our family is blessed to have Pirasha as Our realtor. It is the one best choice we me made when looking for a house, she takes care of everything. She educated, guided and reminded me, at every step, about what to look for, starting from home searching until the closing and even after that. She made sure to understand our interests and always focused to work towards our goals. She has been very flexible to work as per our schedule availability. Pirasha also assisted with other processes including referring to mortgage specialist, getting home insurance and finding a lawyer. She was always there for us, we can reach her anytime for clarifications. She is still there with us, continuing to support us with our next steps with the new home. Pirasha, I want to thank you for taking so much care during the entire process of buying the new home, giving the assurance that you are there and actually being there for us.",
+    rating: 5,
+    tag: "Homebuyer",
+    reviewUrl: "https://www.google.com/maps/contrib/103579536436682622231/reviews?hl=en-GB"
+  },
   {
     name: "Mohamed Hagi",
     location: "Toronto, ON",
@@ -25,6 +35,15 @@ const testimonials: Testimonial[] = [
     text: "Reema was an absolute pleasure to work with! She helped me find the condo I wanted very quickly and made the whole process smooth and stress-free. She always had my best interest at heart, was attentive to my needs, and went above and beyond.",
     rating: 5,
     tag: "Condo Buyer"
+  },
+  {
+    name: "Susan T",
+    location: "GTA, ON",
+    category: "Buyer",
+    text: "I had the pleasure of working with Pirasha to buy my condo, and I couldn’t be happier with the experience. She was incredibly informative every step of the way, taking the time to explain the process and answer all my questions. Her knowledge of the market really stood out, she gave honest insights and always had my best interest in mind. It’s clear that Pirasha genuinely cares about her clients and is committed to helping them make the right decision. If you’re looking for a real estate agent who is professional, knowledgeable, and truly on your side, I highly recommend working with Pirasha!",
+    rating: 5,
+    tag: "Condo Buyer",
+    reviewUrl: "https://www.google.com/maps/contrib/110085351221670522813/reviews?hl=en-GB"
   },
   {
     name: "Leanne Taylor",
@@ -35,12 +54,30 @@ const testimonials: Testimonial[] = [
     tag: "First-Time Buyer"
   },
   {
+    name: "Jenny K",
+    location: "GTA, ON",
+    category: "Seller",
+    text: "Pirasha takes her time & makes everything so seamless! She really cares about her clientele and isn’t so centred on how she can benefit from their transaction like many other agents I’ve come across. She’s always readily available and answers all your questions and concerns even if you’ve asked the same question multiple times. Realtors are everywhere in the GTA but realtors like pirasha are extremely rare. She’s always going above and beyond, during the process of us selling our home she was so informative, she really went over the top for us and that’s something my husband and I are so grateful for. She’s an amazing realtor & a great asset to her brokerage!",
+    rating: 5,
+    tag: "Home Seller",
+    reviewUrl: "https://www.google.com/maps/contrib/113360294609721091612/reviews?hl=en-GB"
+  },
+  {
     name: "Nicole Taylor",
     location: "Toronto, ON",
     category: "Buyer",
     text: "I really appreciated the care and dedication Reema brings to her work. After a lot of thought, I decided it was time for me to relocate from the eastern suburbs to Toronto to help cut down the strain commuting was putting on me. Reema was exceptionally supportive throughout.",
     rating: 5,
     tag: "Relocation Buyer"
+  },
+  {
+    name: "Gajani Baskaranathan",
+    location: "GTA, ON",
+    category: "Buyer",
+    text: "My husband and I are both first time home buyers and purchasing our first home was an absolute breeze with Pirasha. She was very mindful with our preferences and took so much time and effort to find us potential places. She was very attentive to the feedback provided by each for each home as saw and took that into consideration with our upcoming showings. Not only that, when settling on our final home she walked us through the process with so much care and ensured that the property was perfect and safe to live in! She was always available for any questions or advice for this process at any time which is something we really valued as this was our first time purchasing a home. She even got us the home we wanted which was perfect and well affordable within our budget! We highly recommend her to anyone who is purchasing a home, especially for the first time due to her supportive and kindhearted nature. It’s never a business transaction with Pirasha, but a memorable process!",
+    rating: 5,
+    tag: "First-Time Buyer",
+    reviewUrl: "https://www.google.com/maps/contrib/108055781248917098436/reviews?hl=en-GB"
   },
   {
     name: "Sobia Khatoon",
@@ -51,12 +88,30 @@ const testimonials: Testimonial[] = [
     tag: "Home Leasing"
   },
   {
+    name: "Agith Ananthagobal",
+    location: "GTA, ON",
+    category: "Investor",
+    text: "Pirasha, is a professional that sets the standard when it comes to being a great real estate agent/advisor. My family and I have used Pirasha for multiple real estate transactions. Her service speaks for itself! Thank you Pirasha for always delivering results!",
+    rating: 5,
+    tag: "Repeat Client",
+    reviewUrl: "https://www.google.com/maps/contrib/101106383010231094706/reviews?hl=en-GB"
+  },
+  {
     name: "Rusha Khan",
     location: "GTA, ON",
     category: "Buyer",
     text: "Reema has a problem-solving mindset and understands the housing market very well. As a first-time home buyer with very little knowledge about the market, Reema was helpful, honest, and made the whole experience fantastic.",
     rating: 5,
     tag: "First-Time Buyer"
+  },
+  {
+    name: "Genika Fernandes",
+    location: "GTA, ON",
+    category: "Buyer",
+    text: "My husband and I had an incredible experience working with Pirasha. From start to finish, she was extremely professional, responsive and genuinely invested in helping us find the best home and starting our next chapter in our lives. As first-time homebuyers, we had a lot of questions and Pirasha was patient, knowledgeable and took the time to guide us through every step of this process. Her expertise and dedication made what could have been a stressful experience seem seamless and enjoyable. We truly couldn’t have asked for a better Realtor and are beyond grateful for her support in helping us get into our first home. She is just amazing! Highly recommend!",
+    rating: 5,
+    tag: "First-Time Buyer",
+    reviewUrl: "https://www.google.com/maps/contrib/111191582026435353197/reviews?hl=en-GB"
   },
   {
     name: "Nabeel Rahman",
@@ -67,12 +122,30 @@ const testimonials: Testimonial[] = [
     tag: "Buyer & Landlord"
   },
   {
+    name: "Sowthan Ratnaganthy",
+    location: "GTA, ON",
+    category: "Seller",
+    text: "Pirasha was a fantastic partner in our recent home sale. From securing the staging of our home, virtual walkthrough and, more importantly, working around our life schedules with two small children - she was able to sell our home with the exact conditions we wanted - unconditional offer! She stayed on top of all the logistics to ensure a smooth close and we couldn't have been more thrilled about how smooth the process was. I highly recommend her if you're looking for a realtor who's not only going to get you top dollar, but keep you grounded and calm throughout the entire process.",
+    rating: 5,
+    tag: "Home Seller",
+    reviewUrl: "https://www.google.com/maps/contrib/115028298915005932841/reviews?hl=en-GB"
+  },
+  {
     name: "Phillip Henriques",
     location: "GTA, ON",
     category: "Investor",
     text: "I had an incredible experience working with Reema Shahzad as our realtor. She went above and beyond to help us find the perfect income property, and her expertise was evident throughout the entire process.",
     rating: 5,
     tag: "Income Property"
+  },
+  {
+    name: "Thibi Nathan",
+    location: "GTA, ON",
+    category: "Buyer",
+    text: "As first-time home buyers, we were very clueless and nervous about the entire process. I cannot recommend Pirasha enough! She was incredible and made this whole process stress free. She explained every step of the process to us, and answered our several questions. You can tell Pirasha is highly experienced in this industry by the way she communicates her knowledge to us, as well as how smoothly she handled the transactions between us and the seller. Along with her professionalism, she also worked around our complicated scheduled to meet. She would follow up with us and ask us how our side of the application is going, and if we have any questions or if we need any help. We are so grateful to have worked with Pirasha and will definitely be recommending her to our friends and family. For any first-time home buyer, if you are looking for someone who is professional, relatable, reliable and cares, Pirasha is without a doubt an amazing choice!",
+    rating: 5,
+    tag: "First-Time Buyer",
+    reviewUrl: "https://www.google.com/maps/contrib/100927344197525060895/reviews?hl=en-GB"
   },
   {
     name: "Hamza Bin Zubair",
@@ -221,10 +294,21 @@ export default function TestimonialsPage() {
               {/* Reviewer Meta Footer */}
               <div className="flex items-center gap-3 mt-auto border-t border-stone-100 pt-5 relative z-10">
                 <div className="w-10 h-10 rounded-full bg-slate-900 text-[#F9F6F0] flex items-center justify-center font-semibold text-xs shrink-0 tracking-wider">
-                  {review.name.split(' ').map(n => n[0]).join('').slice(0, 2).toUpperCase()}
+                  {review.name.trim().split(/\s+/).filter(Boolean).map((n, idx, arr) => idx === 0 || idx === arr.length - 1 ? n[0] : '').join('').slice(0, 2).toUpperCase()}
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-slate-900 text-xs tracking-wide">{review.name}</h4>
+                  {review.reviewUrl ? (
+                    <a
+                      href={review.reviewUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-slate-900 hover:text-[#4D71A3] transition-colors text-xs tracking-wide block"
+                    >
+                      {review.name}
+                    </a>
+                  ) : (
+                    <h4 className="font-semibold text-slate-900 text-xs tracking-wide">{review.name}</h4>
+                  )}
                   <p className="text-stone-500 text-[11px] font-normal mt-0.5">{review.location}</p>
                 </div>
               </div>

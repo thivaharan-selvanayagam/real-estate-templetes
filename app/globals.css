@@ -97,12 +97,12 @@ body {
   .animate-ticker-left {
     display: flex;
     width: max-content;
-    animation: scroll-left 40s linear infinite;
+    animation: scroll-left 65s linear infinite;
   }
   .animate-ticker-right {
     display: flex;
     width: max-content;
-    animation: scroll-right 40s linear infinite;
+    animation: scroll-right 65s linear infinite;
   }
   
   .animate-ticker-left:hover,

@@ -21,11 +21,25 @@ const row1Testimonials: Testimonial[] = [
     text: "Reema was an absolute pleasure to work with! She helped me find the condo I wanted very quickly and made the whole process smooth and stress-free. She always had my best interest at heart."
   },
   {
+    name: "Susan T",
+    role: "Condo Buyer",
+    location: "GTA",
+    category: "Buyer",
+    text: "I had the pleasure of working with Pirasha to buy my condo, and I couldn’t be happier with the experience. Her knowledge of the market really stood out, giving honest insights and always having my best interest in mind!"
+  },
+  {
     name: "Leanne Taylor",
     role: "First-Time Buyer",
     location: "GTA",
     category: "Buyer",
     text: "Reema was an absolute joy to work with! She helped me originally with my first rental, and now purchasing my very first home! She walked me through every step and was so supportive."
+  },
+  {
+    name: "Jenny K",
+    role: "Home Seller",
+    location: "GTA",
+    category: "Seller",
+    text: "Pirasha takes her time & makes everything so seamless! Realtors are everywhere in the GTA, but realtors like Pirasha are extremely rare. During the process of selling our home she really went over the top for us!"
   },
   {
     name: "Phillip Henriques",
@@ -35,11 +49,25 @@ const row1Testimonials: Testimonial[] = [
     text: "I had an incredible experience working with Reema Shahzad. She went above and beyond to help us find the perfect income property, and her expertise was evident throughout the entire process."
   },
   {
+    name: "Genika Fernandes",
+    role: "First-Time Buyer",
+    location: "GTA",
+    category: "Buyer",
+    text: "My husband and I had an incredible experience working with Pirasha. Her expertise and dedication made what could have been a stressful first-time homebuying experience seem seamless and enjoyable!"
+  },
+  {
     name: "Rusha Khan",
     role: "First-Time Buyer",
     location: "GTA",
     category: "Buyer",
     text: "Reema has a problem-solving mindset and understands the housing market very well. As a first-time home buyer with very little knowledge, she was helpful, honest, and truly fantastic."
+  },
+  {
+    name: "Agith Ananthagobal",
+    role: "Repeat Client",
+    location: "GTA",
+    category: "Investor",
+    text: "Pirasha is a professional that sets the standard when it comes to being a great real estate agent/advisor. My family and I have used Pirasha for multiple real estate transactions. Her service speaks for itself!"
   },
   {
     name: "Sobia Khatoon",
@@ -59,11 +87,25 @@ const row1Testimonials: Testimonial[] = [
 
 const row2Testimonials: Testimonial[] = [
   {
+    name: "Geeta B. G. Rukmini Bolisetty",
+    role: "Homebuyer",
+    location: "GTA",
+    category: "Buyer",
+    text: "Our family is blessed to have Pirasha as our realtor. She educated, guided and reminded us at every step from home searching until closing and even after that—truly taking care of everything!"
+  },
+  {
     name: "Nabeel Syed",
     role: "Portfolio Investor",
     location: "GTA",
     category: "Investor",
     text: "With Reema’s help I purchased my second investment property. She also helped me lease out 2 of my other properties. I appreciate that she has been a valuable resource for me throughout!"
+  },
+  {
+    name: "Sowthan Ratnaganthy",
+    role: "Home Seller",
+    location: "GTA",
+    category: "Seller",
+    text: "Pirasha was a fantastic partner in our home sale. From staging and virtual walkthroughs to working around our schedule with two small children, she sold our home with an unconditional offer!"
   },
   {
     name: "Umna Asim",
@@ -73,11 +115,25 @@ const row2Testimonials: Testimonial[] = [
     text: "Reema helped us get a condo in Mississauga in a very competitive market. She went above and beyond and drove us to showings when we didn't have a car! To this day she continues to help."
   },
   {
+    name: "Gajani Baskaranathan",
+    role: "First-Time Buyer",
+    location: "GTA",
+    category: "Buyer",
+    text: "Purchasing our first home was an absolute breeze with Pirasha. She got us the exact home we wanted well within our budget! It’s never a business transaction with Pirasha, but a memorable process."
+  },
+  {
     name: "Nicole Taylor",
     role: "Relocation Buyer",
     location: "Toronto",
     category: "Buyer",
     text: "I really appreciated the care and dedication Reema brings to her work. She helped me relocate from the eastern suburbs to Toronto to cut down on commuting strain seamlessly."
+  },
+  {
+    name: "Thibi Nathan",
+    role: "First-Time Buyer",
+    location: "GTA",
+    category: "Buyer",
+    text: "As first-time home buyers, Pirasha was incredible and made this whole process stress-free. She explained every step, worked around our schedule, and handled the transaction smoothly!"
   },
   {
     name: "Nabeel Rahman",
@@ -178,7 +234,7 @@ export default function ScrollingTestimonials() {
         </h2>
         
         <p className="text-stone-600 text-sm md:text-base leading-relaxed font-normal max-w-2xl">
-          Read real Google reviews from homebuyers, sellers, and investors who experienced seamless real estate transactions with Reema.
+          Read real Google reviews from homebuyers, sellers, and investors who experienced seamless real estate transactions with Reema and Pirasha.
         </p>
       </div>
 
