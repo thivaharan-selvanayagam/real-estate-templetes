@@ -201,7 +201,7 @@ export default async function SoldListingDetailPage({ params }: PageProps) {
   const mapQuery = encodeURIComponent(fullAddress);
 
   return (
-    <div className="bg-white min-h-screen pt-24 text-slate-900">
+    <div className="bg-white min-h-screen pt-28 lg:pt-36 text-slate-900">
       <div className="max-w-[1440px] mx-auto px-6 lg:px-10">
         
         {/* 1. TOP BREADCRUMB */}

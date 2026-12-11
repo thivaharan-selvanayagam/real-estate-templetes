@@ -107,7 +107,7 @@ export default function AboutPage() {
           <img 
             src={BRAND_CONFIG.meta.coverImage || "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000"}
             alt="RealtHer Group GTA Real Estate Background"
-            className="w-full h-full object-cover opacity-35"
+            className="w-full h-full object-cover object-top opacity-35"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/60 to-slate-950" />
         </div>
@@ -161,7 +161,7 @@ export default function AboutPage() {
                 <img 
                   src={BRAND_CONFIG.agent.fullphoto || "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=800&q=80"} 
                   alt="Reema Shahzad and Pirasha Vygunthavasan" 
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
             </div>

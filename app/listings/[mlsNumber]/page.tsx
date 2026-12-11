@@ -48,7 +48,7 @@ export default async function ListingDetailPage({ params }: { params: Promise<{ 
   const mapQuery = encodeURIComponent(fullAddress);
 
   return (
-    <div className="bg-white min-h-screen pt-24 text-navy">
+    <div className="bg-white min-h-screen pt-28 lg:pt-36 text-navy">
       <div className="max-w-[1440px] mx-auto px-6 lg:px-10">
         
         {/* 1. TOP NAVIGATION / BREADCRUMB */}

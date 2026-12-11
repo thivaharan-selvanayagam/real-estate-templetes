@@ -13,6 +13,12 @@ const config: Config = {
         "navy-light": "#111640",
         gold: "#C9A84C",
         "off-white": "#F5F4F0",
+        primary: {
+          DEFAULT: "#4D71A3",
+          hover: "#3B5B88",
+        },
+        secondary: "#0A0F2E",
+        cream: "#FDFBF7",
       },
       fontFamily: {
         sans: ["Inter", "sans-serif"],

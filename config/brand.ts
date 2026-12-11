@@ -64,3 +64,34 @@ export const BRAND_CONFIG = {
     taupeBg: "bg-[#F9F6F0]",
   }
 };
+
+export const brand = {
+  colors: { primary: '#4D71A3', secondary: '#0A0F2E' },
+  siteName: BRAND_CONFIG.meta.siteName,
+  tagline: BRAND_CONFIG.meta.tagline,
+  brokerage: BRAND_CONFIG.brokerage.name,
+  agent: {
+    name: BRAND_CONFIG.agent.name,
+    title: BRAND_CONFIG.agent.title,
+    email: BRAND_CONFIG.agent.email,
+    phone: BRAND_CONFIG.agent.phone,
+  },
+  address: {
+    street: '8321 Kennedy Rd #21-22',
+    city: 'Markham',
+    region: 'ON',
+    postal: 'L3R 5N4',
+    country: 'Canada',
+  },
+  social: {
+    instagram: BRAND_CONFIG.socials.instagram,
+    facebook: BRAND_CONFIG.socials.facebook,
+    tiktok: BRAND_CONFIG.socials.tiktok,
+  },
+  images: {
+    hero: BRAND_CONFIG.agent.fullphoto || '/images/pirasha.jpg',
+    agent: BRAND_CONFIG.agent.headshot || '/images/pirasha.jpg',
+  },
+};
+
+export type Brand = typeof brand;

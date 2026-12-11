@@ -24,6 +24,7 @@ const navItems = [
     label: "Seller", 
     subItems: [
       { label: "Home Evaluation", href: "/home-evaluation" },
+      { label: "Market Stats", href: "/market-stats" },
       { label: "Seller's Guide", href: "/sellers-guide" },
     ] 
   },
